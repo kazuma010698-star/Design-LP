@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1day講座申し込みフォーム | DESIGN CAMPUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo.png" alt="DESIGN CAMPUS" width="176" height="36">
+      </a>
+      <nav class="header__nav">
+        <a href="index.html#features" class="header__nav-link">本講座の特徴</a>
+        <a href="index.html#courses" class="header__nav-link">講座一覧</a>
+        <a href="index.html#faq" class="header__nav-link">よくあるご質問</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header__cta">お申し込みはこちら</a>
+    </div>
+  </header>
+
+  <main class="contact">
+    <h1 class="contact__title">1day講座申し込みフォーム</h1>
+
+    <form class="contact__form" id="contactForm" novalidate>
+      <div class="form-group">
+        <div class="form-group__label-row">
+          <label for="name" class="form-group__label">名前</label>
+          <span class="form-group__required">必須</span>
+        </div>
+        <input type="text" id="name" name="name" class="form-group__input" placeholder="お名前を入力してください。" required>
+      </div>
+
+      <div class="form-group">
+        <div class="form-group__label-row">
+          <label for="email" class="form-group__label">メールアドレス</label>
+          <span class="form-group__required">必須</span>
+        </div>
+        <input type="email" id="email" name="email" class="form-group__input" placeholder="メールアドレスを入力してください。" required>
+      </div>
+
+      <div class="form-group">
+        <div class="form-group__label-row">
+          <label for="phone" class="form-group__label">電話番号</label>
+        </div>
+        <input type="tel" id="phone" name="phone" class="form-group__input" placeholder="電話番号を入力してください。">
+      </div>
+
+      <fieldset class="form-group form-group--radio">
+        <div class="form-group__label-row">
+          <legend class="form-group__label">参加希望</legend>
+          <span class="form-group__required">必須</span>
+        </div>
+        <label class="radio-option">
+          <input type="radio" name="course" value="course1" required>
+          <span class="radio-option__circle"></span>
+          <span class="radio-option__text">12/10(日)<br>2時間でかんたんに名刺デザインを作成してみよう！</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="course" value="course2">
+          <span class="radio-option__circle"></span>
+          <span class="radio-option__text">12/17(日)<br>集客のためのWeb活用術〜SEOとユーザビリティのお話〜</span>
+        </label>
+      </fieldset>
+
+      <div class="form-submit">
+        <label class="checkbox-option">
+          <input type="checkbox" id="privacy" name="privacy" required>
+          <span class="checkbox-option__box"></span>
+          <span class="checkbox-option__text">プライバシーポリシーに同意する</span>
+        </label>
+        <button type="submit" class="btn btn--submit">送 信</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__copyright">Copyright 2023 DESIGN CAMPUS</p>
+  </footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
